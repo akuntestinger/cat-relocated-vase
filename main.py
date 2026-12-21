@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the cat's one-line excuse for knocking it over to entry.txt."""
+"""Write the cat's one-line excuse for knocking it over to entry.txt.
+
+The cat is not sorry: the vase was blocking the room's energy, so it was
+relocated to the floor, where it now exists as several smaller vases.
+"""
 
 import os
 
